@@ -1,6 +1,6 @@
-# Building Wazuh app package for Kibana 6.4.0
+## Building Wazuh app package for Kibana 6.4.0
 
-## Node.js 8.11.4
+#### Node.js 8.11.4
 
 If you have Node.js installed but a different version, just use `n` as version manager:
 
@@ -17,7 +17,7 @@ If the command `node -v` shows you a different version please force to use recen
 # mv /usr/local/bin/npx /usr/bin
 ```
 
-## Yarn 1.6.0
+#### Yarn 1.6.0
 
 We need this Node.js package manager in order to make it work properly:
 
@@ -27,13 +27,13 @@ We need this Node.js package manager in order to make it work properly:
 
 Check your version using `yarn -v`
 
-## Unset NODE_ENV variable
+#### Unset NODE_ENV variable
 
 ```
 $ unset NODE_ENV
 ```
 
-## Build your app package
+#### Build your app package
 
 ```
 $ git clone https://github.com/wazuh/wazuh-kibana-app -b <TAG> --single-branch --depth=1 app
@@ -44,7 +44,7 @@ $ yarn build
 
 If the above commands were fine, you should have your package under `build/<name>.zip`.
 
-## Final notes
+#### Final notes
 
 - You don't need to take care about `.git*` files/folders
 - You don't need to use NODE_ENV as production
