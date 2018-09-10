@@ -1,1 +1,0 @@
-&copy; 2018 Wazuh, Inc
