@@ -1,6 +1,0 @@
-Welcome to the Wazuh app wiki!
-
-In this wiki, you can find useful resources/knowledge about customizing your Wazuh app, build custom packages, easy development flow, and a few other interesting things.
-
-- [How to build a custom app package](https://github.com/wazuh/wazuh-kibana-app/wiki/Build-Wazuh-app-package)
-- [How to develop a new feature for the app](https://github.com/wazuh/wazuh-kibana-app/wiki/Develop-new-features)
