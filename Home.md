@@ -5,6 +5,7 @@ In this wiki, you can find useful resources/knowledge about customizing your Waz
 - [How to build a custom app package](https://github.com/wazuh/wazuh-kibana-app/wiki/Build-Wazuh-app-package)
 - [How to develop a new feature for the app](https://github.com/wazuh/wazuh-kibana-app/wiki/Develop-new-features)
 - [About our branches and tags](https://github.com/wazuh/wazuh-kibana-app/wiki/About-our-branches-and-tags)
+- [How to use preliminary packages from the Elastic stack](https://github.com/wazuh/wazuh-kibana-app/wiki/How-to-use-preliminary-packages-from-the-Elastic-stack)
 
 Not the answer you are looking for?
 
