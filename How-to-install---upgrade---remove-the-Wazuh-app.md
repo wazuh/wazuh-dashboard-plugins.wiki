@@ -1,8 +1,16 @@
-### Install
+### Install from URL
 
 ```
 systemctl stop kibana
 sudo -u kibana NODE_OPTIONS="--max-old-space-size=3072" /usr/share/kibana/bin/kibana-plugin install https://packages.wazuh.com/wazuhapp/wazuhapp-<WAZUH_VERSION>_<ELASTIC_VERSION>.zip
+systemctl restart kibana
+```
+
+### Install from ZIP
+
+```
+systemctl stop kibana
+sudo -u kibana NODE_OPTIONS="--max-old-space-size=3072" /usr/share/kibana/bin/kibana-plugin install file:///path/app.zip
 systemctl restart kibana
 ```
 
