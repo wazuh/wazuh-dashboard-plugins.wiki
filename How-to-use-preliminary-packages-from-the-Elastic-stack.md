@@ -5,7 +5,7 @@ cd /home/vagrant
 wget https://snapshots.elastic.co/downloads/logstash/logstash-<VERSION>-SNAPSHOT.tar.gz
 tar -xvf logstash-<VERSION>-SNAPSHOT.tar.gz
 rm -f logstash-<VERSION>-SNAPSHOT.tar.gz
-mv logstash-<VERSION>-SNAPSHOT.tar.gz logstash
+mv logstash-<VERSION>-SNAPSHOT logstash
 mkdir ./config/conf.d
 ```
 
