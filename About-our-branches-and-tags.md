@@ -1,7 +1,8 @@
 ### Branches
 
-- The [master](https://github.com/wazuh/wazuh-kibana-app/tree/master) branch has the latest **stable** changes. It also has the same code as the latest released package.
-- Numbered branches such [3.7-6.5](https://github.com/wazuh/wazuh-kibana-app/tree/3.7-6.5), [3.7-6.4](https://github.com/wazuh/wazuh-kibana-app/tree/3.7-6.4)... are **unstable** branches (they are not necessarily  broken but you have no warranty about it)
+- The [stable](https://github.com/wazuh/wazuh-kibana-app/tree/stable) branch has the latest **stable** changes. It also has the same code as the latest released package.
+- The [master](https://github.com/wazuh/wazuh-kibana-app/tree/master) branch has the latest -**not yet released**- changes. It's not necessarily broken but you have no warranty about it.
+- Numbered branches such [3.7-6.5](https://github.com/wazuh/wazuh-kibana-app/tree/3.7-6.5), [3.7-6.4](https://github.com/wazuh/wazuh-kibana-app/tree/3.7-6.4)... are usually stable branches but you have no warranty about them.
 
 ### Tags
 
