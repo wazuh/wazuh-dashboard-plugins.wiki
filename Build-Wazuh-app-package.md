@@ -1,12 +1,12 @@
-## Building Wazuh app package for Kibana 6.5.4
+## Building Wazuh app package for Kibana 6.6.0
 
-#### Node.js 8.14.0
+#### Node.js 8.14.1
 
 If you have Node.js installed but a different version, just use `n` as version manager:
 
 ```
 # npm install -g n
-# n 8.14.0
+# n 8.14.1
 ```
 
 If the command `node -v` shows you a different version please force to use recently installed version:
