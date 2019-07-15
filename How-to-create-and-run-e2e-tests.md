@@ -9,7 +9,7 @@ Kibana has a method to run e2e tests from its plugins, running a special service
 
 ### Startup the test server and running the tests
 
-Before startup, the server you need to change the Filebeat configuration to select the correct Elasticsearch service.
+Before startup the server, you need to change the Filebeat configuration to select the correct Elasticsearch service.
 
 In the terminal execute this command to modify your `filebeat.yml` config file.
 
@@ -18,7 +18,7 @@ In the terminal execute this command to modify your `filebeat.yml` config file.
 sed -i -e 's/YOUR_ELASTIC_SERVER_IP:9200/localhost:9220/g' /etc/filebeat/filebeat.yml
 ```
 
-> Change `YOUR_ELASTIC_SERVER_IP` to the current one in the configuration.
+> Change `YOUR_ELASTIC_SERVER_IP` for the current one in the configuration.
 
 Now go to the plugin path and execute this command:
 
@@ -140,8 +140,16 @@ To finish add the tests to the property `testFiles` of `config.js` file in the r
 // The rest of the code...
 ```
 
+At this moment the tests are ready to execute.
 
+### Page Objects
+Page object explained here...
 
+### Services
+Services explained here...
+
+### Fixtures
+Fixtures explained here...
 
 
 
