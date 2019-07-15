@@ -5,7 +5,7 @@ Kibana has a method to run e2e tests from its plugins, running a special service
 
 - [Filebeat-oss version](https://www.elastic.co/es/downloads/past-releases#filebeat-oss)
 - Google Chrome
-- Branch with folder `./test/functional`
+- A branch with folder `./test/functional`
 
 ### Startup the test server and running the tests
 
