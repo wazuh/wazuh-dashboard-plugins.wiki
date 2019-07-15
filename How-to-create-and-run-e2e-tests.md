@@ -142,11 +142,11 @@ To finish add the tests to the property `testFiles` of `config.js` file in the r
 
 At this moment the tests are ready to execute.
 
-### Page Objects
-Page object explained here...
-
 ### Services
 Services explained here...
+
+### Page Objects
+Page object explained here...
 
 ### Fixtures
 Fixtures explained here...
