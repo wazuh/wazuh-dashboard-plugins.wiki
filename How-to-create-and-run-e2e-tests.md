@@ -1,7 +1,12 @@
 # Introduction
 Kibana has a method to run e2e tests from its plugins, running a special service of Kibana and Elasticsearch. 
 
-This environment uses an Elasticsearch snapshot in the port 9220 and exposes Kibana in the port 5620 of the localhost.  
+This environment uses an Elasticsearch snapshot in the port 9220 and exposes Kibana in the port 5620 of the localhost.
+* [Prerequisites](#prerequisites)
+  * [Install and configure Filebeat oss](#install-and-configure-filebeat-oss)
+  * [Install Google-Chrome](#install-google-chrome)
+* [Startup the test server and running the tests](#startup-the-test-server-and-running-the-tests)
+* [Write new tests](#write-new-tests)
 ### Prerequisites
 
 - [Filebeat-oss version](https://www.elastic.co/es/downloads/past-releases#filebeat-oss)
