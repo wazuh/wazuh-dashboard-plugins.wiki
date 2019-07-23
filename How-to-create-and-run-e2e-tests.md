@@ -1,26 +1,135 @@
 # Introduction
 Kibana has a method to run e2e tests from its plugins, running a special service of Kibana and Elasticsearch. 
 
+This environment uses an Elasticsearch snapshot in the port 9220 and exposes Kibana in the port 5620 of the localhost.  
 ### Prerequisites
 
 - [Filebeat-oss version](https://www.elastic.co/es/downloads/past-releases#filebeat-oss)
 - Google Chrome
 - A branch with folder `./test/functional`
 
-### Startup the test server and running the tests
+In this example, we use a centos 7 server with version 7.2 of Elasticsearch and Kibana for use a Wazuh manager with version 3.9.3. 
 
-Before startup the server, you need to change the Filebeat configuration to select the correct Elasticsearch service.
+[Install Wazuh manager](https://documentation.wazuh.com/3.x/installation-guide/installing-wazuh-server/index.html)
+[Install Elastic Stack](https://documentation.wazuh.com/3.x/installation-guide/installing-elastic-stack/index.html)
 
-In the terminal execute this command to modify your `filebeat.yml` config file.
+#### Install and configure Filebeat oss
 
+If Filebeat is installed but you don't know if it's the oss version, do this:
+
+1. Change the settings of filebeat:
 ```bash
 # Need root permission
-sed -i -e 's/YOUR_ELASTIC_SERVER_IP:9200/localhost:9220/g' /etc/filebeat/filebeat.yml
+sudo sed -i -e 's/YOUR_ELASTIC_SERVER_IP:9200/localhost:9220/g' /etc/filebeat/filebeat.yml
 ```
-
 > Change `YOUR_ELASTIC_SERVER_IP` for the current one in the configuration.
 
-Now go to the plugin path and execute this command:
+2. Start the kibana server
+```bash
+cd [path/to]/kibana
+yarn test:ui:server
+```
+
+3. Execute a Filebeat test output:
+```bash
+sudo filebeat test output
+```
+You have 3 possible outputs:
+
+1. Your Filebeat is oss version
+```bash
+elasticsearch: http://localhost:9220...
+  parse url... OK
+  connection...
+    parse host... OK
+    dns lookup... OK
+    addresses: ::1, 127.0.0.1
+    dial up... OK
+  TLS... WARN secure connection disabled
+  talk to server... OK
+  version: 7.2.0-SNAPSHOT
+```
+If you got this output, skip to the next step.
+
+2. The Elasticsearch server is not running
+```bash
+elasticsearch: http://localhost:9220...
+  parse url... OK
+  connection...
+    parse host... OK
+    dns lookup... OK
+    addresses: ::1, 127.0.0.1
+    dial up... ERROR dial tcp [::1]:9220: connect: connection refused
+```
+Something in your Filebeat configuration or Elastic Stack is bad, check your install or try to execute again the before commands
+
+3. Your Filebeat is not oss version
+```bash
+elasticsearch: http://localhost:9220...
+  parse url... OK
+  connection...
+    parse host... OK
+    dns lookup... OK
+    addresses: ::1, 127.0.0.1
+    dial up... OK
+  TLS... WARN secure connection disabled
+  talk to server... ERROR Connection marked as failed because the onConnect callback failed: This Beat requires the default distribution of Elasticsearch. Please upgrade to the default distribution of Elasticsearch from elastic.co, or downgrade to the oss-only distribution of beats
+```
+
+If you got this output remove filebeat of your system:
+```bash
+sudo yum remove filebeat
+```
+
+We install Filebeat on our system with these commands, if you use another version of Elastic or your environment is different, modify the commands.
+
+```bash
+# Download Filebeat oss
+wget https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-oss-7.2.0-x86_64.rpm
+# or using curl
+curl -so filebeat-oss-7.2.0-x86_64.rpm https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-oss-7.2.0-x86_64.rpm
+
+# Install with RPM
+rpm -i filebeat-oss-7.2.0-x86_64.rpm
+
+# Add the config files
+curl -so /etc/filebeat/filebeat.yml "https://raw.githubusercontent.com/wazuh/wazuh/$wazuh_version/extensions/filebeat/7.x/filebeat.yml"
+curl -so /etc/filebeat/wazuh-template.json "https://raw.githubusercontent.com/wazuh/wazuh/$wazuh_version/extensions/elasticsearch/7.x/wazuh-template.json"
+
+# Change the ip/port of elastic
+sudo sed -i -e 's/YOUR_ELASTIC_SERVER_IP:9200/localhost:9220/g' /etc/filebeat/filebeat.yml
+
+# then restart the Wazuh manager:
+sudo systemctl restart wazuh-manager
+```
+Now you have the Oss version of Filebeat installed.
+
+#### Install Google-Chrome
+For install Google-Chrome in centos we use this commands:
+
+```bash
+# Add the repository
+cat > /etc/yum.repos.d/google-chrome.repo << EOF
+[google-chrome]
+name=google-chrome
+baseurl=http://dl.google.com/linux/chrome/rpm/stable/x86_64
+enabled=1
+gpgcheck=1
+gpgkey=https://dl.google.com/linux/linux_signing_key.pub
+EOF
+
+# Install with yum
+sudo yum install google-chrome-stable
+```
+
+---
+
+### Startup the test server and running the tests
+
+For run the tests are necessary to use two commands, the first start the server of Kibana and Elasticsearch and 
+the second create a webdriver instance to execute the instruction inside the tests. 
+
+Both commands are executed in the Wazuh application path, start the server first.
 
 ```bash
 cd [/path/to/]kibana/plugins/wazuh
@@ -32,13 +141,14 @@ After a few minutes, you got this output.
 
 ![Screenshot from 2019-07-15 12-16-59](https://user-images.githubusercontent.com/3064506/61209647-9e564700-a6fa-11e9-91a8-768eb379c97c.png)
 
-Finish to running the tests execute this command:
+At this moment you can run the tests
 
 ```bash
 yarn test:ui:runner
 ```
 ![Screenshot from 2019-06-28 17-06-58](https://user-images.githubusercontent.com/3064506/60352133-8034db00-99c7-11e9-9dc2-bdc408f9f3c1.png)
 
+---
 ### Write new tests
 To write the tests I base myself on the official documentation of Kibana:
 * https://www.elastic.co/guide/en/kibana/7.2/development-functional-tests.html
