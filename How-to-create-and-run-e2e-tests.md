@@ -155,7 +155,8 @@ yarn test:ui:runner
 
 ---
 ### Write new tests
-To write the tests I base myself on the official documentation of Kibana:
+To write the tests we rely on the official documentation of Kibana:
+
 * https://www.elastic.co/guide/en/kibana/7.2/development-functional-tests.html
 * https://www.elastic.co/guide/en/kibana/7.2/development-plugin-functional-tests.html
 
@@ -171,7 +172,7 @@ functional/
 ``` 
 To explained how to write tests we use an example, this example is `the welcome manager view should have 'Ruleset' link`.
 
-The first step is to locate if the environment has any tests for the `Administration` view, in this case, don't have any tests. Because we add a lot of tests in the future to check some behavior in the `Management` view, we make this structure:
+The first step is to locate if the environment has any test for the `Management' view, in this case, it has no test. As we will add many tests in the future to verify other behaviors in the 'Management' view, we create this structure:
 
 ```bash
 functional/
@@ -198,17 +199,17 @@ export default function ({ getService, loadTestFile }) {
 }
 ```
 
-In the before function, we set the size of the browser to 1200x800px and afterload the tests in `_welcome.js` file.
+In the `before` function, we set the browser size to 1200x800px and then load them from the `_welcome.js` file.
 
-The tests in the `_welcome.js` file can have one or more before functions to define the environment. This is possible for the structure of the test:
+The tests in the `_welcome.js` file may have a function` before` more to define some special state in the environment. This is possible by the test structure:
 
-* `describe('message', () => {*code*}`: The describe function contains the test suite of a use case. Inside this function, you can insert `before`, `after` and `it` functions.
+* `describe ('message', () => {* code *}`: the `describe` function contains the test set of a use case. Within this function, you can insert the functions `before`, `after` and ` it`
 
-* `before(() => {*code*})`: Contain the instruction to set the required environment to run the tests. All code inside this function is executed before the tests.
+* `before (() => {* code *})`: contains the instruction to configure the environment required to run the tests. All the code within this function is executed before the tests.
 
-* `after(() => {*code*})`: Same the before function but the code is executed after the tests.
+* `after (() => {* code *})`: same as the `before` function but the code is executed after the tests.
 
-* `it('message', () => {*code*})`: every function `it` is a test, this can contain one or many `expect` function. The `expect` function is responsible to compare the result of the code execution with the expected result of the tests.
+* `it ('message', () => {* code *})`: each `it` function is a test, it can contain one or more `expect` functions. The `expect` function is the responsible for comparing the result of the code execution with the expected result.
 
 This is the code of the `_welcome.js` file:
 
@@ -237,8 +238,7 @@ export default function({ getService, getPageObjects }) {
 }
 ```
 
-To finish add the tests to the property `testFiles` of `config.js` file in the root of the functional folder.
-
+Finally, add the tests to the `testFiles` property of the` config.js` file in the root of the `functional` folder.
 ```js
 // Some code...
 
