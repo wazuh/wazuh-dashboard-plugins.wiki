@@ -72,10 +72,9 @@ The index file is used as an entry point to define the status of the environment
 export default function ({ getService, loadTestFile }) {
   const browser = getService('browser');
 
-  describe('Overview ', function () {
-    this.tags(['smoke']);
+  describe('Overview ', () => {
 
-    before(async function () {
+    before(async () => {
       await browser.setWindowSize(1200, 800);
     });
     
