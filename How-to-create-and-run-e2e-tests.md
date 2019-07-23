@@ -251,16 +251,12 @@ To finish add the tests to the property `testFiles` of `config.js` file in the r
 
 At this moment the tests are ready to execute.
 
-### Services
-Services explained here...
+```bash
+cd [/path/to/]kibana/plugins/wazuh
 
-### Page Objects
-Page object explained here...
+yarn test:ui:server
 
-### Fixtures
-Fixtures explained here...
-
-### Es_archives
-Es_archives explained here...
-
+# When the server is ready
+yarn test:ui:runner
+```
 
