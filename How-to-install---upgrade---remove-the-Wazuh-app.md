@@ -18,7 +18,7 @@ systemctl restart kibana
 
 ```
 systemctl stop kibana
-/usr/share/kibana/bin/kibana-plugin remove wazuh
+sudo -u kibana /usr/share/kibana/bin/kibana-plugin remove wazuh
 systemctl restart kibana
 ```
 
@@ -26,7 +26,7 @@ systemctl restart kibana
 
 ```
 systemctl stop kibana
-/usr/share/kibana/bin/kibana-plugin remove wazuh
+sudo -u kibana /usr/share/kibana/bin/kibana-plugin remove wazuh
 rm -rf /usr/share/kibana/optimize/bundles
 chown -R kibana:kibana /usr/share/kibana/optimize
 chown -R kibana:kibana /usr/share/kibana/plugins
