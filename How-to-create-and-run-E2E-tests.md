@@ -50,6 +50,9 @@ yarn test:ui:runner
 ```
 ![Screenshot from 2019-06-28 17-06-58](https://user-images.githubusercontent.com/3064506/60352133-8034db00-99c7-11e9-9dc2-bdc408f9f3c1.png)
 
+
+More info in the Kibana documentation: [Delevelopment functional tests](https://www.elastic.co/guide/en/kibana/current/development-functional-tests.html)
+
 ---
 ### Write new tests
 To write the tests we rely on the official documentation of Kibana:
