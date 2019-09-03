@@ -28,24 +28,24 @@ sudo yum install chromium
 
 ### Running the tests
 
-For run the tests are necessary to use two commands, the first start the server of Kibana and Elasticsearch and 
-the second create a webdriver instance to execute the instruction inside the tests. 
+To run the tests, an instance of Kibana and Elasticsearch is required. We recommend using a non-production server because the tests make changes to the configuration of Kibana.
 
-Both commands are executed in the Wazuh application path, start the server first.
+The first step is to configure the environment to specify the addresses and credentials of Kibana and Elasticsearch:
 
 ```bash
-cd [/path/to/]kibana/plugins/wazuh
+# Specify the address and credentials of Kibana
+export TEST_KIBANA_URL=https://kibana:password@my-kibana-instance.internal.net:443
 
-yarn test:ui:server
+# Specify the address and credentials of Elasticsearch
+export TEST_ES_URL=https://elastic:password@my-es-cluster.internal.net:9200
 ```
 
-After a few minutes, you got this output.
-
-![Screenshot from 2019-07-15 12-16-59](https://user-images.githubusercontent.com/3064506/61209647-9e564700-a6fa-11e9-91a8-768eb379c97c.png)
-
-At this moment you can run the tests
-
+The last step is to navigate to the Wazuh application and run the tests.
 ```bash
+# Navigate to Wazuh-app path
+cd /[path]/[to]/kibana/plugins/wazuh
+
+# Run the tests
 yarn test:ui:runner
 ```
 ![Screenshot from 2019-06-28 17-06-58](https://user-images.githubusercontent.com/3064506/60352133-8034db00-99c7-11e9-9dc2-bdc408f9f3c1.png)
