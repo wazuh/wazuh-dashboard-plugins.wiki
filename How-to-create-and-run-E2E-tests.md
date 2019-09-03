@@ -3,110 +3,18 @@ Kibana has a method to run e2e tests from its plugins, running a special service
 
 This environment uses an Elasticsearch snapshot in the port 9220 and exposes Kibana in the port 5620 of the localhost.
 * [Prerequisites](#prerequisites)
-  * [Install Chromium](#install-google-chrome)
+  * [Install Chromium](#install-chromium)
 * [Startup the test server and running the tests](#startup-the-test-server-and-running-the-tests)
 * [Write new tests](#write-new-tests)
 ### Prerequisites
 
-- [Filebeat-oss version](https://www.elastic.co/es/downloads/past-releases#filebeat-oss)
-- Google Chrome
+- Chromium
 - A branch with folder `./test/functional`
 
 In this example, we use a centos 7 server with version 7.2 of Elasticsearch and Kibana for use a Wazuh manager with version 3.9.3. 
 
 [Install Wazuh manager](https://documentation.wazuh.com/3.x/installation-guide/installing-wazuh-server/index.html)
 [Install Elastic Stack](https://documentation.wazuh.com/3.x/installation-guide/installing-elastic-stack/index.html)
-
-#### Install and configure Filebeat oss
-
-If Filebeat is installed but you don't know if it's the oss version, do this:
-
-1. Change the settings of filebeat:
-```bash
-# Need root permission
-sudo sed -i -e 's/YOUR_ELASTIC_SERVER_IP:9200/localhost:9220/g' /etc/filebeat/filebeat.yml
-```
-> Change `YOUR_ELASTIC_SERVER_IP` for the current one in the configuration.
-
-2. Start the kibana server
-```bash
-cd [path/to]/kibana
-yarn test:ui:server
-```
-
-3. Execute a Filebeat test output:
-```bash
-sudo filebeat test output
-```
-You have 3 possible outputs:
-
-1. Your Filebeat is oss version
-```bash
-elasticsearch: http://localhost:9220...
-  parse url... OK
-  connection...
-    parse host... OK
-    dns lookup... OK
-    addresses: ::1, 127.0.0.1
-    dial up... OK
-  TLS... WARN secure connection disabled
-  talk to server... OK
-  version: 7.2.0-SNAPSHOT
-```
-If you got this output, skip to the next step.
-
-2. The Elasticsearch server is not running
-```bash
-elasticsearch: http://localhost:9220...
-  parse url... OK
-  connection...
-    parse host... OK
-    dns lookup... OK
-    addresses: ::1, 127.0.0.1
-    dial up... ERROR dial tcp [::1]:9220: connect: connection refused
-```
-Something in your Filebeat configuration or Elastic Stack is bad, check your install or try to execute again the before commands
-
-3. Your Filebeat is not oss version
-```bash
-elasticsearch: http://localhost:9220...
-  parse url... OK
-  connection...
-    parse host... OK
-    dns lookup... OK
-    addresses: ::1, 127.0.0.1
-    dial up... OK
-  TLS... WARN secure connection disabled
-  talk to server... ERROR Connection marked as failed because the onConnect callback failed: This Beat requires the default distribution of Elasticsearch. Please upgrade to the default distribution of Elasticsearch from elastic.co, or downgrade to the oss-only distribution of beats
-```
-
-If you got this output remove filebeat of your system:
-```bash
-sudo yum remove filebeat
-```
-
-We install Filebeat on our system with these commands, if you use another version of Elastic or your environment is different, modify the commands.
-
-```bash
-# Download Filebeat oss
-wget https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-oss-7.2.0-x86_64.rpm
-# or using curl
-curl -so filebeat-oss-7.2.0-x86_64.rpm https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-oss-7.2.0-x86_64.rpm
-
-# Install with RPM
-rpm -i filebeat-oss-7.2.0-x86_64.rpm
-
-# Add the config files
-curl -so /etc/filebeat/filebeat.yml "https://raw.githubusercontent.com/wazuh/wazuh/$wazuh_version/extensions/filebeat/7.x/filebeat.yml"
-curl -so /etc/filebeat/wazuh-template.json "https://raw.githubusercontent.com/wazuh/wazuh/$wazuh_version/extensions/elasticsearch/7.x/wazuh-template.json"
-
-# Change the ip/port of elastic
-sudo sed -i -e 's/YOUR_ELASTIC_SERVER_IP:9200/localhost:9220/g' /etc/filebeat/filebeat.yml
-
-# then restart the Wazuh manager:
-sudo systemctl restart wazuh-manager
-```
-Now you have the Oss version of Filebeat installed.
 
 #### Install Chromium
 For install Google-Chrome in centos we use this commands:
