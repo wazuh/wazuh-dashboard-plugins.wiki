@@ -4,7 +4,7 @@ Kibana has a method to run e2e tests from its plugins, running a special service
 This environment uses an Elasticsearch snapshot in the port 9220 and exposes Kibana in the port 5620 of the localhost.
 * [Prerequisites](#prerequisites)
   * [Install Chromium](#install-chromium)
-* [Startup the test server and running the tests](#running-the-tests)
+* [Running the tests](#running-the-tests)
 * [Write new tests](#write-new-tests)
 ### Prerequisites
 
