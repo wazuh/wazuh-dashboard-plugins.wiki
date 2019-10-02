@@ -3,7 +3,7 @@ Kibana has a method to run e2e tests from its plugins, running a special service
 
 This environment uses an Elasticsearch snapshot in the port 9220 and exposes Kibana in the port 5620 of the localhost.
 * [Prerequisites](#prerequisites)
-  * [Install Chromium](#install-chromium)
+  * [Install Chrome](#install-chrome)
 * [Running the tests](#running-the-tests)
 * [Write new tests](#write-new-tests)
 ### Prerequisites
@@ -16,12 +16,20 @@ In this example, we use a centos 7 server with version 7.2 of Elasticsearch and 
 [Install Wazuh manager](https://documentation.wazuh.com/3.x/installation-guide/installing-wazuh-server/index.html)
 [Install Elastic Stack](https://documentation.wazuh.com/3.x/installation-guide/installing-elastic-stack/index.html)
 
-#### Install Chromium
-For install Google-Chrome in centos we use this commands:
+#### Install Chrome
+For install Google-Chrome in centos we use these commands:
 
 ```bash
-sudo yum install epel-release
-sudo yum install chromium
+cat > /etc/yum.repos.d/google-chrome.repo << EOF
+[google-chrome]
+name=google-chrome
+baseurl=http://dl.google.com/linux/chrome/rpm/stable/x86_64
+enabled=1
+gpgcheck=1
+gpgkey=https://dl.google.com/linux/linux_signing_key.pub
+EOF
+
+yum install -y google-chrome-stable
 ```
 
 ---
