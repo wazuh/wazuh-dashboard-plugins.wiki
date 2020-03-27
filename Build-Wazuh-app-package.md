@@ -1,4 +1,4 @@
-## Building Wazuh app package for Kibana 6.6.0
+## Building Wazuh app package
 
 #### Node.js 8.14.1
 
