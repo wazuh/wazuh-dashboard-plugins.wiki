@@ -24,7 +24,7 @@ yarn kbn bootstrap
 Now you have Kibana properly configured, let's start it without the Wazuh app:
 
 ```
-yarn start --no-base-path --server.host="0.0.0.0" --elasticsearch.url="http://elastic"
+yarn start --no-base-path --server.host="0.0.0.0" --elasticsearch.url="http://elastic" --no-watch
 ```
 
 Press `ctrl + c` to exit.
