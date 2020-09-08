@@ -9,8 +9,8 @@ First of all, you need a working environment composed at least by the next compo
 
 Once you have all your environment working you'll need also the next tools:
 
-- Node.js 8.11.4
-- Yarn 1.10.1
+- Node.js 10.21.0
+- Yarn 1.22.5
 - Git
 
 ### Setting up Kibana
@@ -45,7 +45,9 @@ echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo s
 echo fs.inotify.max_user_watches=524288 | sudo tee /etc/sysctl.d/40-max-user-watches.conf && sudo sysctl --system
 ```
 
-Now let's configure our app:
+Now let's configure our app,  you'll need the next tools:
+
+- Node.js 8.14.1
 
 ```
 cd kibana
