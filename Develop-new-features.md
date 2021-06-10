@@ -9,9 +9,8 @@ First of all, you need a working environment composed at least by the next compo
 
 Once you have the whole environment working you'll need also the next tools:
 
-- Nvm
-- Yarn
-- Git
+- nvm
+- git
 
 ***
 
@@ -35,23 +34,15 @@ where `branch/tag` is the branch or tag you want to move to. You can check the b
 
 ### 1.2. Apply fixes
 
-Replace `--git-common-dir` with `--git-dir`
+#### For Kibana version lower than 7.10 it is necessary to replace `--git-common-dir` with `--git-dir`
 
-Depending on the version of Kibana in use:
-* For Kibana <=v7.10.0: 
-
-Replace `--git-common-dir` with `--git-dir`:
-
+Depending on the version of Kibana in use, replace --git-common-dir with --git-dir:
 * For Kibana <v7.9.0:
-
 `sed -i -e 's/-git-common-dir/-git-dir/' src/dev/register_git_hook/register_git_hook.js`
-
 * For Kibana> v7.9.x:
-
 `sed -i -e 's/-git-common-dir/-git-dir/' packages/kbn-dev-utils/src/precommit_hook/get_git_dir.ts`
 
-Wazuh-registry.json loop
-_Only Wazuh app for Kibana <4.0_
+#### For Wazuh app version lower than 4.0 it is necessary to ignore changes on wazuh-registry.json
 
 The wazuh-registry.json file where the app stores some data about the configured hosts is found within the app files within Kibana. In development mode, any change in the app files causes Kibana to restart. Ignore the wazuh-registry.json located in the plugin/wazuh directory.
 
@@ -125,14 +116,14 @@ At the root of the Kibana of development:
 
 ### 2.1. Download source code
 
-Inside `<KIBANA_DEV_PATH>/plugins`, clone the Wazuh app repository for Kibana:
-`git clone https://github.com/wazuh/wazuh-kibana-app wazuh`
+Clone the wazuh-kibana-app repository as a submodule:
+`git submodule add -f https://github.com/wazuh/wazuh-kibana-app /plugins/wazuh`
 Go to the cloned directory, and move to the app branch with:
 `git checkout <BRANCH/TAG>`
 
 In case you want to have the source code of the app outside of where you have Kibana, for example in a VM (virtual machine), you can synchronize the source code of the app with the app files within the directory tree of the Kibana of growth. It needs to be synchronized with the `plugins/wazuh` directory. For this you can use rsync or text editor plugins like sftp. This is useful if you want to have separate where the development Kibana and your source code are.
 
-### Using rsync from your host to the development instance
+#### Using rsync from your host to the development instance
 
 ```
 git clone https://github.com/wazuh/wazuh-kibana-app -b <BRANCH>
@@ -150,7 +141,7 @@ If you are using private SSH keys, add this to your rsync command:
 ### 2.2. Install dependencies
 
 If you installed the Kibana dependencies before including the Wazuh plugin code, you can install the plugin dependencies by changing the version to the version specified in the package.json in the node_build field.
-Install the dependencies of the app with the following command being in the root of the wazuh plugin
+Install the dependencies of the app with the following command being at the root of the Wazuh plugin
 
 `yarn`
 
