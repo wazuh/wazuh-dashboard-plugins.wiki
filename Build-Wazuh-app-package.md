@@ -1,4 +1,17 @@
-## Building Wazuh app package
+## Building Wazuh app package for Kibana > 7.10
+
+To build the Wazuh plugin to the new Kiban platform you will need to have installed Kibana dev, please follow this [article](https://github.com/wazuh/wazuh-kibana-app/wiki/Develop-new-features) in case you don't.
+
+After you have already mounted Kibana dev (with bootstrap) and the corresponding NodeJs and Yarn version installed follow these steps:
+1. Move to the Wazuh plguin folder `cd <kibana-path>/kibana/plugins/wazuh`
+2. Run the build script `yarn build`
+3. Select the Kibana version target i.e. `7.10.2`
+
+If the above commands were fine, you should have your package under `build/<name>.zip`.
+
+----
+
+## Building Wazuh app package for Kibana < 7.10
 
 #### Node.js 8.14.1
 
@@ -37,3 +50,4 @@ $ yarn build
 ```
 
 If the above commands were fine, you should have your package under `build/<name>.zip`.
+
