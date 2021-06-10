@@ -11,7 +11,7 @@ If the above commands were fine, you should have your package under `build/<name
 
 ----
 
-## Building Wazuh app package for Kibana < 7.10
+## Building Wazuh app package for Kibana 7.9 or lower
 
 #### Node.js 8.14.1
 
