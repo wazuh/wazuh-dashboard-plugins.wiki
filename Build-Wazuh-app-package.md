@@ -1,4 +1,4 @@
-## Building Wazuh app package for Kibana > 7.10
+## Building Wazuh app package for Kibana 7.10 or higher
 
 To build the Wazuh plugin to the new Kiban platform you will need to have installed Kibana dev, please follow this [article](https://github.com/wazuh/wazuh-kibana-app/wiki/Develop-new-features) in case you don't.
 
