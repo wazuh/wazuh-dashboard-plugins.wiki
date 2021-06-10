@@ -9,8 +9,8 @@ First of all, you need a working environment composed at least by the next compo
 
 Once you have the whole environment working you'll need also the next tools:
 
-- Node.js 10.21.0
-- Yarn 1.22.5
+- Nvm
+- Yarn
 - Git
 
 ***
@@ -37,10 +37,17 @@ where `branch/tag` is the branch or tag you want to move to. You can check the b
 
 Replace `--git-common-dir` with `--git-dir`
 
-Depending on the version of Kibana in use, replace --git-common-dir with --git-dir:
+Depending on the version of Kibana in use:
+* For Kibana <=v7.10.0: 
+
+Replace `--git-common-dir` with `--git-dir`:
+
 * For Kibana <v7.9.0:
+
 `sed -i -e 's/-git-common-dir/-git-dir/' src/dev/register_git_hook/register_git_hook.js`
+
 * For Kibana> v7.9.x:
+
 `sed -i -e 's/-git-common-dir/-git-dir/' packages/kbn-dev-utils/src/precommit_hook/get_git_dir.ts`
 
 Wazuh-registry.json loop
