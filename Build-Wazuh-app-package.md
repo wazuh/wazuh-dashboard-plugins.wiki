@@ -9,6 +9,14 @@ After you have already mounted Kibana dev (with bootstrap) and the corresponding
 
 If the above commands were fine, you should have your package under `build/<name>.zip`.
 
+### IMPORTANT:
+<p>
+Wazuh app 4.1.5 and 4.2.0 are compatible with Kibana 7.11.2, but there is an exception to build this combination of versions.
+
+There is an issue when Wazuh app 4.1.5 or 4.2.0 is built for Kibana 7.11.2 using Kibana dev 7.11.2. There are some incompatibility interfaces, so the Wazuh app stops working after the health check.
+The workaround is to build the Wazuh app 4.1.5 or 4.2.0 for Kibana 7.11.2 but using Kibana dev 7.10.2. In this way, the app works properly.
+</p> 
+
 ----
 
 ## Building Wazuh app package for Kibana 7.9 or lower
