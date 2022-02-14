@@ -4,7 +4,17 @@
  
 | Wazuh app | Kibana  | Open Distro for Elasticsearch | Package                                                                    |
 | :-------: | :-----: | :---------------------------: | :------------------------------------------------------------------------: |
-|   4.2.5   |  7.10.2 |            1.13.2             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.4_7.10.2-1.zip> |
+|   4.2.5   |  7.14.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.14.2-1.zip> |
+|   4.2.5   |  7.14.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.14.1-1.zip> |
+|   4.2.5   |  7.14.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.14.0-1.zip> |
+|   4.2.5   |  7.13.4 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.13.4-1.zip> |
+|   4.2.5   |  7.13.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.13.3-1.zip> |
+|   4.2.5   |  7.13.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.13.2-1.zip> |
+|   4.2.5   |  7.13.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.13.1-1.zip> |
+|   4.2.5   |  7.13.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.13.0-1.zip> |
+|   4.2.5   |  7.12.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.12.1-1.zip> |
+|   4.2.5   |  7.11.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.11.2-1.zip> |
+|   4.2.5   |  7.10.2 |            1.13.2             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.10.2-1.zip> |
 |   4.2.4   |  7.12.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.4_7.12.1-1.zip> |
 |   4.2.4   |  7.11.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.4_7.11.2-1.zip> |
 |   4.2.4   |  7.10.2 |            1.13.2             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.4_7.10.2-1.zip> |
@@ -133,10 +143,3 @@
 |   3.8.2   |  6.5.4  |         0.7.0 - 0.7.1         | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.8.2_6.5.4.zip>             |
 |   3.8.1   |  6.5.4  |         0.7.0 - 0.7.1         | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.8.1_6.5.4.zip>             |
 |   3.8.0   |  6.5.4  |         0.7.0 - 0.7.1         | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.8.0_6.5.4.zip>             |
-
-
-## Wazuh - OpenSearch Dashboards compatibility matrix
-
-| Wazuh app |     OpenSearch Dashboards     | Package                                                                    |
-| :-------: | :---------------------------: | :------------------------------------------------------------------------- |
-|     -     |            -                  |                                   -                                        |
