@@ -4,6 +4,17 @@
  
 | Wazuh app | Kibana  | Open Distro for Elasticsearch | Package                                                                    |
 | :-------: | :-----: | :---------------------------: | :------------------------------------------------------------------------: |
+|   4.2.6   |  7.14.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.14.2-1.zip> |
+|   4.2.6   |  7.14.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.14.1-1.zip> |
+|   4.2.6   |  7.14.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.14.0-1.zip> |
+|   4.2.6   |  7.13.4 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.13.4-1.zip> |
+|   4.2.6   |  7.13.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.13.3-1.zip> |
+|   4.2.6   |  7.13.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.13.2-1.zip> |
+|   4.2.6   |  7.13.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.13.1-1.zip> |
+|   4.2.6   |  7.13.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.13.0-1.zip> |
+|   4.2.6   |  7.12.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.12.1-1.zip> |
+|   4.2.6   |  7.11.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.11.2-1.zip> |
+|   4.2.6   |  7.10.2 |            1.13.2             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.10.2-1.zip> |
 |   4.2.5   |  7.14.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.14.2-1.zip> |
 |   4.2.5   |  7.14.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.14.1-1.zip> |
 |   4.2.5   |  7.14.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.14.0-1.zip> |
