@@ -4,6 +4,24 @@
  
 | Wazuh app | Kibana  | Open Distro for Elasticsearch | Package                                                                    |
 | :-------: | :-----: | :---------------------------: | :------------------------------------------------------------------------: |
+|   4.3.3   |  7.17.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.3_7.17.3-1.zip> |
+|   4.3.3   |  7.17.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.3_7.17.2-1.zip> |
+|   4.3.3   |  7.17.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.3_7.17.1-1.zip> |
+|   4.3.3   |  7.17.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.3_7.17.0-1.zip> |
+|   4.3.3   |  7.16.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.3_7.16.3-1.zip> |
+|   4.3.3   |  7.16.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.3_7.16.2-1.zip> |
+|   4.3.3   |  7.16.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.3_7.16.1-1.zip> |
+|   4.3.3   |  7.16.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.3_7.16.0-1.zip> |
+|   4.3.3   |  7.10.2 |            1.13.x             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.3_7.10.2-1.zip> |
+|   4.3.2   |  7.17.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.2_7.17.3-1.zip> |
+|   4.3.2   |  7.17.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.2_7.17.2-1.zip> |
+|   4.3.2   |  7.17.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.2_7.17.1-1.zip> |
+|   4.3.2   |  7.17.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.2_7.17.0-1.zip> |
+|   4.3.2   |  7.16.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.2_7.16.3-1.zip> |
+|   4.3.2   |  7.16.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.2_7.16.2-1.zip> |
+|   4.3.2   |  7.16.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.2_7.16.1-1.zip> |
+|   4.3.2   |  7.16.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.2_7.16.0-1.zip> |
+|   4.3.2   |  7.10.2 |            1.13.x             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.2_7.10.2-1.zip> |
 |   4.3.1   |  7.17.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.1_7.17.3-1.zip> |
 |   4.3.1   |  7.17.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.1_7.17.2-1.zip> |
 |   4.3.1   |  7.17.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.1_7.17.1-1.zip> |
@@ -12,7 +30,7 @@
 |   4.3.1   |  7.16.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.1_7.16.2-1.zip> |
 |   4.3.1   |  7.16.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.1_7.16.1-1.zip> |
 |   4.3.1   |  7.16.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.1_7.16.0-1.zip> |
-|   4.3.1   |  7.10.2 |            1.13.2             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.1_7.10.2-1.zip> |
+|   4.3.1   |  7.10.2 |            1.13.x             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.1_7.10.2-1.zip> |
 |   4.3.0   |  7.17.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.0_7.17.3-1.zip> |
 |   4.3.0   |  7.17.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.0_7.17.2-1.zip> |
 |   4.3.0   |  7.17.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.0_7.17.1-1.zip> |
@@ -21,7 +39,18 @@
 |   4.3.0   |  7.16.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.0_7.16.2-1.zip> |
 |   4.3.0   |  7.16.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.0_7.16.1-1.zip> |
 |   4.3.0   |  7.16.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.0_7.16.0-1.zip> |
-|   4.3.0   |  7.10.2 |            1.13.2             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.0_7.10.2-1.zip> |
+|   4.3.0   |  7.10.2 |            1.13.x             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.0_7.10.2-1.zip> |
+|   4.2.7   |  7.14.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.14.2-1.zip> |
+|   4.2.7   |  7.14.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.14.1-1.zip> |
+|   4.2.7   |  7.14.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.14.0-1.zip> |
+|   4.2.7   |  7.13.4 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.13.4-1.zip> |
+|   4.2.7   |  7.13.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.13.3-1.zip> |
+|   4.2.7   |  7.13.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.13.2-1.zip> |
+|   4.2.7   |  7.13.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.13.1-1.zip> |
+|   4.2.7   |  7.13.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.13.0-1.zip> |
+|   4.2.7   |  7.12.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.12.1-1.zip> |
+|   4.2.7   |  7.11.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.11.2-1.zip> |
+|   4.2.7   |  7.10.2 |            1.13.x             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.7_7.10.2-1.zip> |
 |   4.2.6   |  7.14.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.14.2-1.zip> |
 |   4.2.6   |  7.14.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.14.1-1.zip> |
 |   4.2.6   |  7.14.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.14.0-1.zip> |
@@ -32,7 +61,7 @@
 |   4.2.6   |  7.13.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.13.0-1.zip> |
 |   4.2.6   |  7.12.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.12.1-1.zip> |
 |   4.2.6   |  7.11.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.11.2-1.zip> |
-|   4.2.6   |  7.10.2 |            1.13.2             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.10.2-1.zip> |
+|   4.2.6   |  7.10.2 |            1.13.x             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.6_7.10.2-1.zip> |
 |   4.2.5   |  7.14.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.14.2-1.zip> |
 |   4.2.5   |  7.14.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.14.1-1.zip> |
 |   4.2.5   |  7.14.0 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.2.5_7.14.0-1.zip> |
@@ -82,6 +111,10 @@
 |   4.0.0   |  7.9.3  |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.0.0_7.9.3-1.zip>  |
 |   4.0.0   |  7.9.2  |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.0.0_7.9.2-1.zip>  |
 |   4.0.0   |  7.9.1  |            1.10.1             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.0.0_7.9.1-1.zip>  |
+|   3.13.4  |  7.9.2  |                               | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.4_7.9.2.zip>            |
+|   3.13.3  |  7.9.2  |                               | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.3_7.9.2.zip>            |
+|   3.13.3  |  7.9.1  |            1.10.1             | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.3_7.9.1.zip>            |
+|   3.13.3  |  7.8.0  |             1.9.0             | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.3_7.8.0.zip>            |
 |   3.13.2  |  7.9.1  |            1.10.1             | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.2_7.9.1.zip>            |
 |   3.13.2  |  7.8.0  |             1.9.0             | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.2_7.8.0.zip>            |
 |   3.13.1  |  7.9.1  |                               | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.1_7.9.1.zip>            |
