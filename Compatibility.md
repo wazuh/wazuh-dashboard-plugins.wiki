@@ -4,7 +4,7 @@
  
 | Wazuh app | Kibana  | Open Distro for Elasticsearch | Package                                                                    |
 | :-------: | :-----: | :---------------------------: | :------------------------------------------------------------------------: |
-|   4.3.4   |  7.17.4 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.4_7.17.3-1.zip> |
+|   4.3.4   |  7.17.4 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.4_7.17.4-1.zip> |
 |   4.3.4   |  7.17.3 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.4_7.17.3-1.zip> |
 |   4.3.4   |  7.17.2 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.4_7.17.2-1.zip> |
 |   4.3.4   |  7.17.1 |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.3.4_7.17.1-1.zip> |
