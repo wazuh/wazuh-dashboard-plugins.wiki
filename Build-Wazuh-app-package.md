@@ -1,11 +1,14 @@
-## Building Wazuh app package for Kibana 7.10 or higher
+# How to build a Wazuh App package
 
-To build the Wazuh plugin for the Kibana 7.10 or higher platform you will need to have installed Kibana dev, please follow this [article](https://github.com/wazuh/wazuh-kibana-app/wiki/Develop-new-features) in case you don't have Kibana dev installed yet.
+## Kibana 7.10 or higher
 
-After you have already mounted Kibana dev (with bootstrap) and the corresponding NodeJs and Yarn version installed follow these steps:
-1. Move to the Wazuh plguin folder `cd <kibana-path>/kibana/plugins/wazuh`
+To build a redistributable package of the Wazuh plugin for Kibana 7.10 or higher, you will need to have installed Kibana dev, please follow this [article](https://github.com/wazuh/wazuh-kibana-app/wiki/Develop-new-features) in case you don't have Kibana dev installed yet.
+
+After you have already mounted Kibana Dev (with bootstrap) and the corresponding NodeJS and Yarn version installed, follow these steps:
+1. Move to the Wazuh plugin folder `cd <kibana-path>/kibana/plugins/wazuh`
+2. Use the required NodeJS version, install it if necessary: `nvm use`
 2. Run the build script `yarn build`
-3. Put the Kibana version target i.e. `7.10.2`
+3. Put the Kibana version target, i.e. `7.10.2`
 
 If the above commands were fine, you should have your package under `build/<name>.zip`.
 
@@ -30,7 +33,7 @@ If you have Node.js installed but a different version, just use `n` as version m
 # n 8.14.1
 ```
 
-If the command `node -v` shows you a different version please force to use recently installed version:
+If the command `node -v` shows you a different version, please force using recently installed version:
 
 ```
 # mv /usr/local/bin/node /usr/bin

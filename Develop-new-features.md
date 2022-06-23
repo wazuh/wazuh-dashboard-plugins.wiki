@@ -1,33 +1,34 @@
-### Requirements
+# Requirements
 
-First of all, you need a working environment composed at least by the next components:
+First, you need a working environment composed at least by the next components:
 
-- 1 x Wazuh manager
-- 1 x Wazuh API
-- 1 x Filebeat 
+- 1 x Wazuh server (including a reachable Wazuh API)
+- 1 x Filebeat
 - 1 x Elasticsearch
 
-Once you have the whole environment working you'll need also the next tools:
+Once you have the whole environment working, you'll also need the next tools:
 
-- nvm
-- git
+- [nvm](https://github.com/nvm-sh/nvm#install--update-script)
+- [Git](https://git-scm.com/downloads)
 
 ***
 
-### Setting up Kibana
+# Setting up Kibana
 
-### 1. Development Kibana
+## 1. Kibana Dev
+
+**Warning**: do NOT use `root`.
 
 ### 1.1. Download
 
-Clone the repository in one of two ways:
-* Clone the entire repository:
+Clone the repository in one of the following ways:
+- Clone the entire repository:
 `git clone https://github.com/elastic/kibana`
-* Clone a single branch of the repository:
+- Clone a single branch of the repository:
 `git clone --single-branch --depth 1 -b v <KIBANA_VERSION> https://github.com/elastic/kibana`
 where `<KIBANA_VERSION>` is the version you want to install.
 
-The above commands will create a folder called kibana in the current directory.
+The above commands will create a folder called Kibana in the current directory.
 If you cloned the entire repository, you can move to the branch you want with:
 `git checkout <branch/tag>`
 where `branch/tag` is the branch or tag you want to move to. You can check the branches and tags available in the Kibana repository.
