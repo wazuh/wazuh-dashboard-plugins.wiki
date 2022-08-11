@@ -68,7 +68,7 @@ We will describe some workarounds to apply the customizations over the installed
 
 :warning: These steps only apply to the production Wazuh plugin.
 
-1. Replace the the category label in the plugin platform menu.
+1. Replace the category label in the plugin platform menu.
 ```sh
 sed -i 's|label:"Wazuh"|label:"<PLUGIN_CATEGORY_LABEL>"|g' <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.plugin.js
 ```
@@ -97,7 +97,7 @@ Example:
 # Change the category name in the plugin platform menu
 sed -i 's|label:"Wazuh"|label:"Custom category"|g' /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js
 
-# Build compressed files
+# Build the compressed files
 gzip -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js.gz
 brotli -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js.br
 ```
@@ -135,7 +135,7 @@ Example:
 # Change the plugin name in the plugin platform menu
 sed -i 's|title:"Wazuh"|title:"Custom plugin"|g' /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js
 
-# Build compressed files
+# Build the compressed files
 gzip -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js.gz
 brotli -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js.br
 ```
@@ -174,7 +174,135 @@ Example:
 # Change plugin name in the browser tab name
 sed -i 's/chrome\.docTitle\.change("Wazuh"/chrome\.docTitle\.change("Custom plugin"/' /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js
 
-# Build compressed files
+# Build the compressed files
 gzip -c /usr/share/wazuh-dashboard/target/public/wazuh.chunk.9.js > /usr/share/wazuh-dashboard/target/public/wazuh.chunk.9.js.gz
 brotli -c /usr/share/wazuh-dashboard/target/public/wazuh.chunk.9.js > /usr/share/wazuh-dashboard/target/public/wazuh.chunk.9.js.br
+```
+
+### Plugin help - Wazuh support text.
+
+:warning: These steps only apply to the production Wazuh plugin.
+
+```sh
+# Change the text
+sed -i 's|Wazuh support|<CUSTOM_SUPPORT>|' <PLUGIN_PLATFORM_PATH_ROOT>/target/public/wazuh.plugin.js
+
+# Build the compressed files
+gzip -c <PLUGIN_PLATFORM_PATH_ROOT>/target/public/wazuh.plugin.js > <PLUGIN_PLATFORM_PATH_ROOT>/target/public/wazuh.plugin.js.gz
+brotli -c <PLUGIN_PLATFORM_PATH_ROOT>/target/public/wazuh.plugin.js > <PLUGIN_PLATFORM_PATH_ROOT>/target/public/wazuh.plugin.js.br
+```
+
+where:
+- `<CUSTOM_SUPPORT>` is the custom text
+- `<PATH_TO_WAZUH_PLUGIN_ROOT>` is the path to the Wazuh plugin files are located in the file system. By default, depending on the plugin platform:
+    - Kibana: `/usr/share/kibana/plugins/wazuh`
+    - Wazuh dashboard: `/usr/share/wazuh-dashboard/plugins/wazuh`
+
+Example:
+- plugin platform: Wazuh dashboard
+- custom support: Custom support
+
+```sh
+# Change the text
+sed -i 's|Wazuh support|Custom support|' /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js
+
+# Build the compressed files
+gzip -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js.gz
+brotli -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js.br
+```
+
+### Plugin help - Wazuh icon in Documentation link.
+
+:warning: These steps only apply to the production Wazuh plugin.
+
+```sh
+# Change the URL to the image file
+sed -i 's|prepend(Object(assets\["b"\])("icon.svg"))})," Documentation"|prepend("<SUBPATH_TO_SERVED_ASSET>")})," Documentation"|' <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.plugin.js
+
+# Build the compressed files
+gzip -c <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.plugin.js > <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.plugin.js.gz
+brotli -c <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.plugin.js > <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.plugin.js.br
+```
+
+where:
+- `<SUBPATH_TO_SERVED_ASSET>` is the subpath to the file served in the server
+- `<PATH_TO_WAZUH_PLUGIN_ROOT>` is the path to the Wazuh plugin files are located in the file system. By default, depending on the plugin platform:
+    - Kibana: `/usr/share/kibana/plugins/wazuh`
+    - Wazuh dashboard: `/usr/share/wazuh-dashboard/plugins/wazuh`
+
+Example:
+- plugin platform: Wazuh dashboard
+- file served in: plugins/wazuh/assets/custom_image.png (file located in the file system in: `/usr/share/wazuh-dashboard/plugins/wazuh/public/assets/custom_image.png`)
+
+```sh
+# Change the URL to the image file
+sed -i 's|prepend(Object(assets\["b"\])("icon.svg"))})," Documentation"|prepend("plugins/wazuh/assets/custom_image.png")})," Documentation"|' /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js
+
+# Build the compressed files
+gzip -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js.gz
+brotli -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js.br
+```
+
+## Plugin platform: Wazuh dashboard
+
+### Plugin platform help - Wazuh documentation text link.
+
+:warning: These steps only apply to the production Wazuh plugin.
+
+```sh
+# Change the link text
+sed -i 's|Wazuh documentation|<CUSTOM_LINK_TEXT>|' <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js
+
+# Build the compressed files
+gzip -c <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js > <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js.gz
+brotli -c <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js > <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js.br
+```
+
+where:
+- `<CUSTOM_LINK_TEXT>` is the link text
+- `<PATH_TO_PLUGIN_PLATFORM_ROOT>` is the path to the plugin platform files are located in the file system. By default, depending on the plugin platform:
+    - Wazuh dashboard: `/usr/share/wazuh-dashboard`
+
+Example:
+- plugin platform: Wazuh dashboard
+- custom link text: Custom documentation
+
+```sh
+# Change the link text
+sed -i 's|Wazuh documentation|Custom documentation|' /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js
+
+# Build the compressed files
+gzip -c /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js > /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js.gz
+brotli -c /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js > /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js.br
+```
+
+### Plugin platform help - Ask Wazuh text link.
+
+:warning: These steps only apply to the production Wazuh plugin.
+
+```sh
+# Change the link text
+sed -i 's|Ask Wazuh|<CUSTOM_ASK>|' <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js
+
+# Build the compressed files
+gzip -c <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js > <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js.gz
+brotli -c <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js > <PATH_TO_PLUGIN_PLATFORM_ROOT>/src/core/target/public/core.entry.js.br
+```
+
+where:
+- `<CUSTOM_ASK>` is the link text
+- `<PATH_TO_PLUGIN_PLATFORM_ROOT>` is the path to the plugin platform files are located in the file system. By default, depending on the plugin platform:
+    - Wazuh dashboard: `/usr/share/wazuh-dashboard`
+
+Example:
+- plugin platform: Wazuh dashboard
+- custom ask: Ask custom
+
+```sh
+# Change the link text
+sed -i 's|Ask Wazuh|Ask custom|' /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js
+
+# Build the compressed files
+gzip -c /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js > /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js.gz
+brotli -c /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js > /usr/share/wazuh-dashboard/src/core/target/public/core.entry.js.br
 ```
