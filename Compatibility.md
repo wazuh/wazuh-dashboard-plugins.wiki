@@ -153,6 +153,7 @@
 |   4.0.0   |  7.9.3  |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.0.0_7.9.3-1.zip>  |
 |   4.0.0   |  7.9.2  |                               | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.0.0_7.9.2-1.zip>  |
 |   4.0.0   |  7.9.1  |            1.10.1             | <https://packages.wazuh.com/4.x/ui/kibana/wazuh_kibana-4.0.0_7.9.1-1.zip>  |
+|   3.13.5  |  7.9.2  |                               | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.5_7.9.2.zip>            |
 |   3.13.4  |  7.9.2  |                               | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.4_7.9.2.zip>            |
 |   3.13.3  |  7.9.2  |                               | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.3_7.9.2.zip>            |
 |   3.13.3  |  7.9.1  |            1.10.1             | <https://packages.wazuh.com/wazuhapp/wazuhapp-3.13.3_7.9.1.zip>            |
