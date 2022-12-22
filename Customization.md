@@ -272,8 +272,8 @@ Example:
 sed -i 's/name:"Level 12 or above alerts",type:"range",gte:"12"/name:"Level 8 or above alerts",type:"range",gte:"8"/' /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js
 
 # Build the compressed files
-gzip -c /usr/share/wazuh-dashboard/plugins/target/public/wazuh.chunk.9.js > /usr/share/wazuh-dashboard/plugins/target/public/wazuh.chunk.9.js.gz
-brotli -c /usr/share/wazuh-dashboard/plugins/target/public/wazuh.chunk.9.js > /usr/share/wazuh-dashboard/plugins/target/public/wazuh.chunk.9.js.br
+gzip -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js.gz
+brotli -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js.br
 ```
 
 ## Plugin platform: Wazuh dashboard
