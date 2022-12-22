@@ -242,6 +242,40 @@ gzip -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js >
 brotli -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.plugin.js.br
 ```
 
+### Plugin - Level 12 or above alerts metric.
+
+:warning: These steps only apply to the production Wazuh plugin.
+
+:information_source: This metric is in the **Security events** module.
+
+```sh
+# Change the minimum level in the metric
+sed -i 's/name:"Level 12 or above alerts",type:"range",gte:"12"/name:"Level <ALERT_LEVEL> or above alerts",type:"range",gte:"<ALERT_LEVEL>"/' <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.chunk.9.js
+
+# Build the compressed files
+gzip -c <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.chunk.9.js > <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.chunk.9.js.gz
+brotli -c <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.chunk.9.js > <PATH_TO_WAZUH_PLUGIN_ROOT>/target/public/wazuh.chunk.9.js.br
+```
+
+Where:
+- `<ALERT_LEVEL>` is the minimum alert level to consider in the metric
+- `<PATH_TO_WAZUH_PLUGIN_ROOT>` is the path to the Wazuh plugin files are located in the file system. By default, depending on the plugin platform:
+    - Kibana: `/usr/share/kibana/plugins/wazuh`
+    - Wazuh dashboard: `/usr/share/wazuh-dashboard/plugins/wazuh`
+
+Example:
+- plugin platform: Wazuh dashboard
+- minimum alert level: 8
+
+```sh
+# Change the minimum level in the metric
+sed -i 's/name:"Level 12 or above alerts",type:"range",gte:"12"/name:"Level 8 or above alerts",type:"range",gte:"8"/' /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js
+
+# Build the compressed files
+gzip -c /usr/share/wazuh-dashboard/plugins/target/public/wazuh.chunk.9.js > /usr/share/wazuh-dashboard/plugins/target/public/wazuh.chunk.9.js.gz
+brotli -c /usr/share/wazuh-dashboard/plugins/target/public/wazuh.chunk.9.js > /usr/share/wazuh-dashboard/plugins/target/public/wazuh.chunk.9.js.br
+```
+
 ## Plugin platform: Wazuh dashboard
 
 ### Plugin platform help - Wazuh documentation text link.
