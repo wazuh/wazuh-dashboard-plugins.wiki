@@ -276,6 +276,23 @@ gzip -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js 
 brotli -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js > /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.js.br
 ```
 
+### Plugin - PDF reports header
+
+:warning: These steps only apply to the production Wazuh plugin.
+
+1. Edit the value of `REPORTS_PAGE_HEADER_TEXT` variable in the `<PATH_TO_WAZUH_PLUGIN_ROOT>/common/constants.js` file:
+
+```js
+const REPORTS_PAGE_HEADER_TEXT = 'info@wazuh.com\nhttps://wazuh.com';
+```
+
+Where:
+- `<PATH_TO_WAZUH_PLUGIN_ROOT>` is the path to the Wazuh plugin files are located in the file system. By default, depending on the plugin platform:
+    - Kibana: `/usr/share/kibana/plugins/wazuh`
+    - Wazuh dashboard: `/usr/share/wazuh-dashboard/plugins/wazuh`
+
+2. Restart the Kibana/Wazuh dashboard service
+
 ## Plugin platform: Wazuh dashboard
 
 ### Plugin platform help - Wazuh documentation text link.
