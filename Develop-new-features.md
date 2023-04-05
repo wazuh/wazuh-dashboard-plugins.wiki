@@ -1,3 +1,5 @@
+> The latest versions of the Wazuh plugin can be developed through a [development environment](https://github.com/wazuh/wazuh-kibana-app/tree/master/docker#readme) based on Docker containers.
+
 ### Requirements
 
 First of all, you need a working environment composed at least by the next components:
