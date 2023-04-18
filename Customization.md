@@ -278,6 +278,8 @@ brotli -c /usr/share/wazuh-dashboard/plugins/wazuh/target/public/wazuh.chunk.9.j
 
 ### Plugin - PDF reports header
 
+:information_source: For Wazuh 4.4.0 or higher, this can be done through a plugin setting.
+
 :warning: These steps only apply to the production Wazuh plugin.
 
 1. Edit the value of `REPORTS_PAGE_HEADER_TEXT` variable in the `<PATH_TO_WAZUH_PLUGIN_ROOT>/common/constants.js` file:
