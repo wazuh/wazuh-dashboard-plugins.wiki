@@ -480,7 +480,7 @@
 
 ## Branches
 
-- The [master](https://github.com/wazuh/wazuh-dashboard-plugins/tree/master) branch has the latest -**not yet released**- changes. It's not necessarily broken but you have no warranty about it.
+- The [main](https://github.com/wazuh/wazuh-dashboard-plugins/tree/main) branch has the latest -**not yet released**- changes. It's not necessarily broken but you have no warranty about it.
 - Numbered branches such [4.4](https://github.com/wazuh/wazuh-dashboard-plugins/tree/4.4) are compatible with Wazuh dashboard and have the last patch version released.
 - Numbered branches such [4.4-7.10](https://github.com/wazuh/wazuh-dashboard-plugins/tree/4.4-7.10) are compatible with Kibana (7.10.x) and have the last patch version released.
 - Numbered branches such [4.4-7.16](https://github.com/wazuh/wazuh-dashboard-plugins/tree/4.4-7.10) are compatible with Kibana (7.16.x and 7.17.x) and have the last patch version released.
@@ -1034,7 +1034,7 @@ systemctl restart logstash
 
 ## Develop new features
 
-> The latest versions of the Wazuh plugin can be developed through a [development environment](https://github.com/wazuh/wazuh-dashboard-plugins/tree/master/docker#readme) based on Docker containers.
+> The latest versions of the Wazuh plugin can be developed through a [development environment](https://github.com/wazuh/wazuh-dashboard-plugins/tree/main/docker#readme) based on Docker containers.
 
 ### Requirements
 

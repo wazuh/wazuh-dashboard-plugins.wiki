@@ -1,6 +1,6 @@
 ### Branches
 
-- The [master](https://github.com/wazuh/wazuh-dashboard-plugins/tree/master) branch has the latest -**not yet released**- changes. It's not necessarily broken but you have no warranty about it.
+- The [main](https://github.com/wazuh/wazuh-dashboard-plugins/tree/main) branch has the latest -**not yet released**- changes. It's not necessarily broken but you have no warranty about it.
 - Numbered branches such `4.4.5` are development branches for Wazuh dashboard. They are removed when the related tag is created and the version is released.
 
 ### Tags
